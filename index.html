@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="" />
+    <meta name="author" content="" />
+    <title>NovaReciclagem</title>
+    <link rel="icon" href="./imagens/favicon.png" type="image/png">
+    <link href="css/styles.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body id="quemsomos">
+
+    <!-- Menu -->
+    <div class="navmenu dnone">
+        <div class="itensmenu">
+            <div style="width:20%;">
+                <img class="logo" src="./imagens/logo.png">
+            </div>
+            <div class="itens dnone">
+                <div class="item">
+                    <a href="#quemsomos">
+                        Quem somos
+                       </a>
+                </div>
+                <div class="item">
+                    <a href="#servicos">
+                        Serviços
+                        </a>
+                </div>
+                <div class="item">
+                    <a href="#clientes">
+                            Clientes
+                          </a>
+                </div>
+                <div class="item">
+                    <a href="#time">
+                        Nosso time
+                          </a>
+                </div>
+            </div>
+            <div class="divcontato dnone">
+                <div>
+                    <a class="contato" href="#contato">
+                      Contato
+                         </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-navbar">
+
+        <div class="mobile-logo">
+            <img src="./imagens/logo.png" alt="Logo">
+        </div>
+
+        <!-- Botão hamburger -->
+        <div class="mobile-hamburger" onclick="toggleMobileMenu()">☰</div>
+
+        <!-- Menu sanduíche -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-item"><a href="#quemsomos">Quem somos</a></div>
+            <div class="mobile-item"><a href="#servicos">Serviços</a></div>
+            <div class="mobile-item"><a href="#clientes">Clientes</a></div>
+            <div class="mobile-item"><a href="#time">Nosso time</a></div>
+            <div class="mobile-item"><a class="contato" href="#contato">Contato</a></div>
+        </div>
+    </div>
+
+    <!-- Quem somos -->
+    <section class="boxsobre dcoluna">
+        <div class="boxtexto">
+            <h1>
+                Novareciclagem
+            </h1>
+            <p>
+                A Novareciclagem é uma empresa especializada em soluções ambientais que, desde 2003, desenvolve iniciativas inovadoras para transformar resíduos em recursos valiosos. Nosso trabalho vai além da reciclagem tradicional: atuamos também com projetos de compostagem,
+                dando um novo destino a resíduos orgânicos e promovendo a economia circular.
+                <br><br> Com foco na sustentabilidade econômica, social e ambiental, contribuímos para a preservação do meio ambiente, incentivamos práticas conscientes e ajudamos empresas e comunidades a reduzir seu impacto ecológico, sempre com responsabilidade
+                e inovação.
+            </p>
+        </div>
+        <div class="boximagem">
+            <img src="./imagens/img1.png">
+        </div>
+    </section>
+
+    <!-- Valores-->
+    <section class="boxvalores">
+        <div class="divvalor">
+            <h2>Nossos valores</h2>
+            <div class="valores">
+                <div class="valor">
+                    <img class="imgvalor" src="./imagens/etica.png">
+                    <p class="pvalor">
+                        Ética
+                    </p>
+                </div>
+                <div class="valor">
+                    <img class="imgvalor" src="./imagens/honestidade.png">
+                    <p class="pvalor">
+                        Honestidade
+                    </p>
+                </div>
+                <div class="valor">
+                    <img class="imgvalor" src="./imagens/respeito.png">
+                    <p class="pvalor">
+                        Respeito
+                    </p>
+                </div>
+                <div class="valor">
+                    <img class="imgvalor" src="./imagens/inovacao.png">
+                    <p class="pvalor">
+                        Inovação
+                    </p>
+                </div>
+                <div class="valor">
+                    <img class="imgvalor" src="./imagens/sustentabilidade.png">
+                    <p class="pvalor">
+                        Sustentabilidade
+                    </p>
+                </div>
+                <div id="servicos"></div>
+            </div>
+    </section>
+
+    <!-- Serviços-->
+    <section class="secservicos">
+        <h2>Conheça nossos serviços</h2>
+        <div class="boxservicos">
+            <div class="servico">
+                <img class="imgservico" src="./imagens/gestaoresiduos.png">
+                <h3>Gestão de Resíduos</h3>
+                <p>
+                    • Soluções de gestão, tratamento e destinação final de resíduos;
+                    <br><br> • Implantação de Planos de Gerenciamento de Resíduos Sólidos e P.G.R.S.S;
+                    <br><br> • Administração de área de resíduos, solventes, óleo e álcool;
+                    <br><br> • Controle de documentação ambiental de fornecedores.
+                </p>
+            </div>
+            <div class="servico">
+                <img class="imgservico" src="./imagens/reciclagem.png">
+                <h3>Reciclagem e Destinação</h3>
+                <p>
+                    • Destinação de resíduos eletrônicos (lâmpadas, equipamentos, etc);
+                    <br><br> • Auditoria de processos de reciclagem e destinação final;
+                    <br><br> • Gestão de descaracterização de recicláveis;
+                    <br><br> • Coleta seletiva e reciclagem de óleos vegetal e mineral, cartuchos e toners.
+                </p>
+            </div>
+            <div class="servico">
+                <img class="imgservico" src="./imagens/tratamento.png">
+                <h3>Tratamento Ambiental e Compostagem</h3>
+                <p>
+                    • Compostagem de processos orgânicos industriais;
+                    <br><br> • Gestão de lodo de ETE e efluentes;
+                    <br><br> • Adequação para disposição final;
+                    <br><br> • Co-processamento de resíduos contaminados não recicláveis;
+                    <br><br> • Incineração de resíduos não recicláveis.
+                </p>
+            </div>
+
+            <div class="servico">
+                <img class="imgservico" src="./imagens/laudos.png">
+                <h3>Laudos e Licenciamento</h3>
+                <p>
+                    • Laudos de caracterização e gerenciamento de riscos;
+                    <br><br> • Suporte técnico na obtenção e regularização de CADRI´s;
+                    <br><br> • Licenciamento ambiental.
+                </p>
+            </div>
+            <div class="servico">
+                <img class="imgservico" src="./imagens/capacitacao.png">
+                <h3>Capacitação e Consultoria</h3>
+                <p>
+                    • Palestras, treinamentos e cursos relativos à sustentabilidade e meio ambiente;
+                    <br><br> • Suporte técnico ambiental.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- clientes-->
+    <section id="clientes">
+        <div>
+            <h2 class="txtclientes dnone">
+                Marcas que fazem parte da nossa jornada
+            </h2>
+            <h2 class="txtclientescel none">
+                Marcas que fazem parte
+                <br> da nossa jornada
+            </h2>
+        </div>
+        <div class="slider dnone">
+            <div class="slide-track">
+                <!-- coloque aqui suas 24 imagens com o padrão solicitado -->
+                <div class="slide"><img src="./imagens/cliente01.png" alt="Logo Cliente 1"></div>
+                <div class="slide"><img src="./imagens/cliente02.png" alt="Logo Cliente 2"></div>
+                <div class="slide"><img src="./imagens/cliente03.png" alt="Logo Cliente 3"></div>
+                <div class="slide"><img src="./imagens/cliente04.png" alt="Logo Cliente 4"></div>
+                <div class="slide"><img src="./imagens/cliente05.png" alt="Logo Cliente 5"></div>
+                <div class="slide"><img src="./imagens/cliente06.png" alt="Logo Cliente 6"></div>
+                <div class="slide"><img src="./imagens/cliente07.png" alt="Logo Cliente 7"></div>
+                <div class="slide"><img src="./imagens/cliente08.png" alt="Logo Cliente 8"></div>
+                <div class="slide"><img src="./imagens/cliente09.png" alt="Logo Cliente 9"></div>
+                <div class="slide"><img src="./imagens/cliente10.png" alt="Logo Cliente 10"></div>
+                <div class="slide"><img src="./imagens/cliente11.png" alt="Logo Cliente 11"></div>
+                <div class="slide"><img src="./imagens/cliente12.png" alt="Logo Cliente 12"></div>
+                <div class="slide"><img src="./imagens/cliente13.png" alt="Logo Cliente 13"></div>
+                <div class="slide"><img src="./imagens/cliente14.png" alt="Logo Cliente 14"></div>
+                <div class="slide"><img src="./imagens/cliente15.png" alt="Logo Cliente 15"></div>
+                <div class="slide"><img src="./imagens/cliente16.png" alt="Logo Cliente 16"></div>
+                <div class="slide"><img src="./imagens/cliente17.png" alt="Logo Cliente 17"></div>
+                <div class="slide"><img src="./imagens/cliente18.png" alt="Logo Cliente 18"></div>
+                <div class="slide"><img src="./imagens/cliente19.png" alt="Logo Cliente 19"></div>
+                <div class="slide"><img src="./imagens/cliente20.png" alt="Logo Cliente 20"></div>
+                <div class="slide"><img src="./imagens/cliente21.png" alt="Logo Cliente 21"></div>
+                <div class="slide"><img src="./imagens/cliente22.png" alt="Logo Cliente 22"></div>
+                <div class="slide"><img src="./imagens/cliente23.png" alt="Logo Cliente 23"></div>
+                <div class="slide"><img src="./imagens/cliente24.png" alt="Logo Cliente 24"></div>
+            </div>
+        </div>
+        <div class="carousel-mobile none">
+            <div class="carousel-track">
+                <img src="./imagens/cliente01.png">
+                <img src="./imagens/cliente02.png">
+                <img src="./imagens/cliente03.png">
+                <img src="./imagens/cliente04.png">
+                <img src="./imagens/cliente05.png">
+                <img src="./imagens/cliente06.png">
+                <img src="./imagens/cliente07.png">
+                <img src="./imagens/cliente08.png">
+                <img src="./imagens/cliente09.png">
+                <img src="./imagens/cliente10.png">
+                <img src="./imagens/cliente11.png">
+                <img src="./imagens/cliente12.png">
+                <img src="./imagens/cliente13.png">
+                <img src="./imagens/cliente14.png">
+                <img src="./imagens/cliente15.png">
+                <img src="./imagens/cliente16.png">
+                <img src="./imagens/cliente17.png">
+                <img src="./imagens/cliente18.png">
+                <img src="./imagens/cliente19.png">
+                <img src="./imagens/cliente20.png">
+                <img src="./imagens/cliente21.png">
+                <img src="./imagens/cliente22.png">
+                <img src="./imagens/cliente23.png">
+                <img src="./imagens/cliente24.png">
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Nosso time -->
+    <section class="time">
+        <div id="time"></div>
+        <h2>Nosso time</h2>
+        <div class="boxtime">
+            <div class="pessoa">
+                <img class="imgpessoa" src="./imagens/ricardo.png">
+                <div class="divinfos">
+                    <h4 class="nomepessoa">
+                        Ricardo Moutinho
+                    </h4>
+                    <p class="txtpesssoa">
+                        Sociólogo, com 20 anos de experiência em gestão de facilities, a 20 anos atuando na área de Meio Ambiente. Implementou e dirigiu projetos e serviços de gestão ambiental em mais de 25 empresas, nos últimos 9 anos, através da Novareciclagem, tais como Hopital
+                        Sírio-Libanês, IBM, Pamcary e Hospital Albert Einstein.
+                    </p>
+                </div>
+            </div>
+            <div class="pessoa reverse">
+                <div class="divinfos">
+                    <h4 class="nomepessoa">
+                        Marina Alves de Souza
+                    </h4>
+
+                    <p class="txtpesssoa">
+                        Paisagista, com experiência de 15 anos. Formação na Faculdade Cantareira, Manequinho Lopes e Parque Previdência. Integra o Clube dos Amigos das Orquídeas e o Projeto Cultivar para Preservar Orquídeas. Larga experiência em procedimentos de higiene e limpeza
+                        para indústrias e laboratórios, incluindo GMP e 5S , em empresas tais como Natura, Avon e Shopping Center Norte. Realizou diversos treinamentos e oficinas em empresas de grande porte voltados para hortas, compostagem e reciclagem
+                        de materiais.
+                    </p>
+                </div>
+                <img class="imgpessoa" src="./imagens/marina.png">
+            </div>
+            <div class="pessoa">
+                <img class="imgpessoa" src="./imagens/fernando.png">
+                <div class="divinfos">
+                    <h4 class="nomepessoa">
+                        Fernando Augusto A. Pessoa
+                    </h4>
+                    <p class="txtpesssoa">
+                        Graduado em Administração pela Faculdade Estácio Uniradial, atuando a mais quatro anos em projetos ambientais e gestão de resíduos através da Novareciclagem em Empresas tais como Hospital Albert Einstein, Rede Record, Roland e Hospital Sírio Libanês dentre
+                        outras.
+                    </p>
+                </div>
+            </div>
+            <div class="pessoa reverse">
+                <div class="divinfos">
+                    <h4 class="nomepessoa">
+                        Nilson Borlina Maia
+                    </h4>
+                    <p class="txtpesssoa">
+                        Engenheiro Agrônomo pela ESALQ/USP, Doutor em solos e nutrição de plantas, 18 anos de experiência como pesquisador de plantas medicinais e aromáticas no Instituto Agronômico de Campinas- IAC. Professor da PUC Campinas, desenvolveu pesquisas por mais de
+                        8 anos na EMBRAPA E Copersucar.
+                    </p>
+                </div>
+                <img class="imgpessoa" src="./imagens/nilson.png">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato-->
+    <section class="contato-section" id="contato">
+        <!-- Frase de impacto -->
+        <div class="impacto">
+            <h2>Vamos transformar ideias em resultados?</h2>
+            <p>Entre em contato e descubra como podemos crescer juntos.
+                <br><br> Proteja sua empresa e o planeta com a destinação correta de resíduos!
+            </p>
+        </div>
+
+        <!-- Formulário de contato -->
+        <div class="form-container">
+            <form method="post" class="form-contato">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+
+                <label for="email">Endereço de e-mail</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" placeholder="Digite sua mensagem..." required></textarea>
+
+                <div class="button" type="submit">Enviar mensagem</div>
+            </form>
+        </div>
+    </section>
+
+    <!--Whatsapp-->
+    <a href="https://wa.me/5511998935504" target="_blank" class="whatsapp-float">
+        <img src="./imagens/wpp.png" alt="WhatsApp">
+    </a>
+    <!-- Footer-->
+    <footer>
+        <p>© 2025 Novareciclagem – Desenvolvido por Paula Costa.</p>
+    </footer>
+
+    <script src="./js/scripts.js"></script>
+</body>
+
+</html>
