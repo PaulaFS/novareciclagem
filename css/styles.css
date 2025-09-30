@@ -1,0 +1,536 @@
+@charset "UTF-8";
+html {
+    scroll-behavior: smooth !important;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #00574f;
+    color: white;
+    scroll-behavior: smooth !important;
+    overflow-x: hidden;
+}
+
+.navmenu {
+    z-index: 99999;
+    width: 100%;
+    position: fixed;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+    box-shadow: -1px -5px 15px;
+    background-color: white;
+    color: black;
+}
+
+.itensmenu {
+    display: flex;
+    width: 85%;
+}
+
+.itensmenu,
+div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.itensmenu,
+div,
+a {
+    display: flex;
+    align-items: center;
+}
+
+.itens {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    padding: 0 5%;
+}
+
+.item {
+    display: flex;
+}
+
+.logo {
+    width: 65%;
+}
+
+.boxsobre {
+    display: flex;
+    margin-top: 10%;
+    margin-bottom: 5%;
+    align-items: center;
+    justify-content: center;
+}
+
+.boxtexto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 40%;
+    margin-right: 5%;
+}
+
+h1 {
+    width: -webkit-fill-available;
+}
+
+.boxvalores {
+    display: flex;
+    margin-bottom: 5%;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.valores {
+    display: flex;
+    flex-direction: row;
+    margin: 3% 0;
+}
+
+.divvalor {
+    flex-direction: column;
+    background-color: #fb8500;
+    border-radius: 30px;
+    width: 60%;
+    color: white;
+    padding: 1% 5% 1%;
+}
+
+.imgvalor {
+    width: 50%;
+}
+
+.valor {
+    flex-direction: column;
+}
+
+.pvalor {
+    font-size: large;
+}
+
+.secservicos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+}
+
+.boxservicos {
+    flex-wrap: wrap;
+    display: flex;
+    width: 100%;
+    gap: 3%;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.servico {
+    margin: 1% 0;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid white;
+    border-radius: 30px;
+    padding: 2%;
+    width: 25%;
+    background-color: #f1f1f1;
+    box-shadow: 0 4px 17px rgba(0, 0, 0, 2.3);
+    color: black;
+}
+
+.imgservico {
+    width: 70%;
+}
+
+h3 {
+    text-align: center;
+}
+
+.time {
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3%;
+}
+
+.boxtime {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    width: 70%;
+    gap: 4vh
+}
+
+.pessoa {
+    background-color: #eeeeee;
+    border-radius: 30px;
+    padding: 3%;
+    border: 3px solid #fb8500;
+}
+
+.imgpessoa {
+    width: 20%;
+    border: 3px solid #fb8500;
+    border-radius: 50%;
+}
+
+.divinfos {
+    flex-direction: column;
+    padding: 0 5%;
+    display: flex;
+    align-items: start;
+    color: black;
+}
+
+.nomepessoa {
+    color: black;
+    font-size: 150%;
+    margin: 0;
+}
+
+h2 {
+    font-size: 1.6em;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+a:hover {
+    color: #fb8500;
+    transform: scale(1.1);
+}
+
+.contato {
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.contato:hover {
+    color: white;
+    transform: scale(1.1);
+}
+
+.divcontato {
+    width: 20%;
+}
+
+.contato {
+    display: flex;
+    padding: 10px 25px;
+    background-color: #fb8500;
+    border-radius: 30px;
+    color: white!important;
+    font-weight: bold;
+}
+
+.contato-section {
+    display: flex;
+}
+
+.impacto {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background: #00443d;
+    text-align: center;
+}
+
+.impacto h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.impacto p {
+    font-size: 1.2rem;
+    color: #ddd;
+}
+
+.form-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    background: #00796b;
+}
+
+.form-contato {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-contato label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+.form-contato textarea {
+    resize: none;
+}
+
+.form-contato .button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #003d35;
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.form-contato .button:hover {
+    background-color: #002b26;
+    transform: scale(1.05);
+}
+
+#clientes {
+    width: 100%;
+    background-color: white;
+    color: #00574f;
+    padding: 5% 0 7%;
+    margin: 3%;
+}
+
+.txtclientes {
+    margin-bottom: 6%;
+}
+
+.whatsapp-float {
+    position: fixed;
+    width: 4.5%;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.whatsapp-float img {
+    width: 100%;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.none {
+    display: none;
+}
+
+.mobile-navbar {
+    display: none;
+    align-items: center;
+    justify-content: space-evenly;
+    background: #fff;
+    padding: 4%;
+    border-bottom: 1px solid #ddd;
+    position: relative;
+}
+
+.mobile-logo img {
+    width: 45%;
+}
+
+.mobile-hamburger {
+    font-size: 45px;
+    cursor: pointer;
+    z-index: 1001;
+    color: #00574f;
+    position: absolute;
+    right: 8%;
+}
+
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background: #fff;
+    width: 220px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.mobile-item {
+    margin-bottom: 10px;
+}
+
+.mobile-item a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.mobile-menu.show {
+    display: flex;
+}
+
+.carousel {
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+    justify-content: flex-start;
+}
+
+.carousel-track {
+    display: flex;
+    width: max-content;
+}
+
+.carousel-track img {
+    height: 80px;
+    margin: 0 30px;
+    object-fit: contain;
+}
+
+@media (max-width: 1000px) {
+    .carousel-track img {
+        height: 50px;
+        margin: 0 15px;
+    }
+    .mobile-navbar {
+        display: flex;
+    }
+    .contato-section {
+        flex-direction: column;
+    }
+    .impacto,
+    .form-container {
+        flex: none;
+        height: auto;
+        padding: 30px;
+    }
+    .navmenu {
+        position: inherit;
+    }
+    .dnone {
+        display: none;
+    }
+    .logo {
+        width: 39vw;
+    }
+    .dcoluna {
+        flex-direction: column;
+    }
+    .boxtexto {
+        width: 90%;
+        margin: 0;
+    }
+    .boxtexto h1 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .boximagem {
+        width: 80%;
+        margin: 3% 0;
+    }
+    .valores {
+        flex-direction: column;
+    }
+    h2 {
+        font-size: 1.4em;
+    }
+    .valores {
+        flex-wrap: wrap;
+        flex-direction: row;
+    }
+    .valor {
+        width: 45%;
+    }
+    .divvalor {
+        width: 80%;
+    }
+    .boxservicos {
+        flex-wrap: nowrap;
+        flex-direction: column;
+        align-items: center;
+    }
+    .servico {
+        width: 100%;
+        margin-bottom: 10%;
+    }
+    .txtclientescel {
+        text-align: center;
+        display: flex;
+        margin: 0 0 15%;
+    }
+    .secservicos {
+        align-items: center;
+    }
+    .servico p {
+        padding: 0 5%;
+    }
+    .pessoa {
+        flex-direction: column;
+    }
+    .imgpessoa {
+        width: 65%;
+        margin: 2% 0;
+    }
+    .reverse {
+        flex-direction: column-reverse;
+    }
+    .nomepessoa {
+        text-align: center;
+    }
+    .boxtime {
+        width: 85%;
+    }
+    .divinfos {
+        align-items: center;
+    }
+    footer p {
+        text-align: center;
+    }
+    .whatsapp-float {
+        position: fixed !important;
+        width: 15%;
+        bottom: 20px;
+        right: 20px;
+        z-index: 1000;
+    }
+    #clientes {
+        max-width: 100%;
+        padding: 15% 0 18%;
+    }
+}
