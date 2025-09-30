@@ -20,7 +20,7 @@ items.forEach(el => {
 });
 
 let pos = 0;
-let speed = 5; // pixels por frame (~30px/s em 60fps)
+let speed = 3; // pixels por frame (~30px/s em 60fps)
 
 function animate() {
     pos -= speed;
